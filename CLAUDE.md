@@ -15,7 +15,7 @@ App compagnon quotidien pour le musulman. **Mission centrale** : organiser sa jo
 **Périmètre à garder net** : pratique quotidienne du musulman. Hors périmètre : finance/patrimoine islamique, zakat pro B2B, annuaire. La calculatrice zakat perso reste (simple, ponctuelle).
 
 ## Stack
-- **App** : React Native (Expo) + TypeScript.
+- **App** : app web installable (PWA), responsive mobile d'abord puis ordinateur (colonne centrée). Décision du 27/12/2026 ; Expo reste une option pour une V2.
 - **Backend/BDD/Auth/Storage** : Supabase (PostgreSQL, RLS, auth email/Google/Apple).
 - **Notifs** : Expo Push + notifications locales (prières, hors-ligne).
 - **Horaires de prière** : API Mawaqit.
@@ -37,9 +37,10 @@ App compagnon quotidien pour le musulman. **Mission centrale** : organiser sa jo
 - **Auth** (simulée UI).
 
 ## Design system
-- Palette **sobre** : émeraude `#0E7C5A` / foncé `#075E45`, ocre `#C7892D`, tons papier crème. Éviter le vif "IA".
-- Titres serif **Fraunces** ; corps **Plus Jakarta Sans**.
-- Motif **zellige** discret (étoiles 8 branches) en filigrane sur les heros.
+- Style **iOS récent**, sobre, sans fantaisie (refonte du 27/12/2026, voir PRODUCT.md et .impeccable/surfaces/index-html.md).
+- Palette inspirée de la Mosquée du Prophète : vert `#0D5A3C`, blanc marbre chaud, fond pierre `#F3F1EC`, bordures `#E6E0D4`, filets dorés `#C9A75E` ; couleurs de catégorie conservées.
+- Police système Apple (SF) ; polices arabes conservées. Cartes bordées 1 px, coins 18-26 px, barre d'onglets en capsule flottante.
+- Refusé par Nassim : arc solaire / ciel qui change, dégradés décoratifs, motifs.
 - Icônes SVG soignées (proto ne peut pas embarquer de vraies images bitmap).
 
 ## Contraintes connues (proto HTML)
